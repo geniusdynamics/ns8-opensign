@@ -50,7 +50,7 @@ buildah config --entrypoint=/ \
 	--label="org.nethserver.tcp-ports-demand=2" \
 	--label="org.nethserver.rootfull=0" \
     --label="org.nethserver.min-core=3.0.0" \
-	--label="org.nethserver.images=docker.io/mongo:9.0.8 docker.io/opensign/opensign:main docker.io/opensign/opensignserver:main" \
+	--label="org.nethserver.images=library/mongo:9.0.9 docker.io/opensign/opensign:main docker.io/opensign/opensignserver:main" \
 	"${container}"
 # Commit the image
 buildah commit "${container}" "${repobase}/${reponame}"
